@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@iconscout/react-unicons": "^2.2.5",
+    "axios": "^1.13.6",
+    "react-redux": "^9.2.0",
+    "redux": "^5.0.1"
+  }
+}
